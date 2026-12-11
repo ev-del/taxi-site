@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="Такси Комфорт ПМР и Молдова. Поездки по Приднестровью и Молдове, трансфер в аэропорт и на автовокзалы Кишинёва. Ford Fusion.">
+<title>Такси Комфорт — ПМР и Молдова</title>
+<style>
+:root{--bg:#0b0c0d;--panel:#151719;--gold:#c9a45c;--gold-light:#ead39d;--white:#f6f3ed;--muted:#aaa69d;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 42px));margin:auto}
+header{position:absolute;inset:0 0 auto;z-index:5;border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:900;letter-spacing:2px;font-size:19px}.logo b{color:var(--gold)}.links{display:flex;gap:27px;color:#d1cdc4;font-size:13px}.links a:hover{color:var(--gold-light)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:4px;font-weight:700;font-size:14px;transition:.2s;border:1px solid transparent}.gold{background:var(--gold);color:#151515}.gold:hover{background:var(--gold-light);transform:translateY(-2px)}.ghost{border-color:#ffffff55}.ghost:hover{border-color:var(--gold);color:var(--gold-light)}
+.hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,6,7,.97),rgba(5,6,7,.83) 44%,rgba(5,6,7,.24)),linear-gradient(0deg,var(--bg),transparent 35%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2100&q=88') center/cover}
+.hero:after{content:"";position:absolute;right:5%;bottom:7%;width:230px;height:230px;border:1px solid #c9a45c55;border-radius:50%;box-shadow:0 0 0 22px #c9a45c0b,0 0 0 46px #c9a45c08}
+.hero-content{position:relative;z-index:1;padding:150px 0 100px;max-width:690px}.kicker{color:var(--gold-light);font-size:11px;font-weight:bold;letter-spacing:4px;text-transform:uppercase}.hero h1{font-size:clamp(43px,7vw,82px);line-height:1.02;letter-spacing:-2px;margin:19px 0}.hero h1 span{color:var(--gold-light)}.lead{font-size:18px;color:#d0ccc3;max-width:570px;margin:0 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.mini-info{display:flex;gap:22px;flex-wrap:wrap;margin-top:45px;color:#d3cec4;font-size:13px}.mini-info span:before{content:"✦";color:var(--gold);margin-right:8px}
+.strip{border-block:1px solid var(--line);background:#111314}.strip-inner{display:grid;grid-template-columns:repeat(3,1fr)}.strip-item{padding:21px 24px;border-right:1px solid var(--line)}.strip-item:last-child{border:0}.strip-item strong{display:block;color:var(--gold-light);font-size:14px}.strip-item small{color:var(--muted);font-size:12px}
+section{padding:88px 0}.eyebrow{color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}.heading{font-size:clamp(31px,4vw,47px);line-height:1.13;margin:12px 0 15px}.sub{color:var(--muted);max-width:680px;margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:38px}.service{padding:28px;background:linear-gradient(145deg,#1b1d1e,#121415);border:1px solid var(--line);min-height:215px;position:relative;overflow:hidden}.service:after{content:"";position:absolute;width:95px;height:95px;border:1px solid #c9a45c30;border-radius:50%;right:-28px;bottom:-35px}.symbol{font-size:26px;color:var(--gold);margin-bottom:14px}.service h3{margin:0 0 8px;font-size:19px}.service p{margin:0;color:var(--muted);font-size:14px}
+.about{background:linear-gradient(120deg,#171717,#0e1011);border-block:1px solid var(--line)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.car-photo{height:390px;background:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1300&q=85') center/cover;border:1px solid #c9a45c55;position:relative}.car-photo:after{content:"FORD FUSION";position:absolute;bottom:16px;left:16px;background:#0b0c0de8;padding:8px 13px;color:var(--gold-light);font-size:11px;letter-spacing:2px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:26px}.feature{display:flex;gap:10px;color:#d8d3ca;font-size:13px}.feature i{font-style:normal;color:var(--gold)}
+.route-box{margin-top:36px;padding:28px;border:1px solid var(--line);background:var(--panel);display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px}.route-title{font-size:21px;font-weight:bold}.route-text{color:var(--muted);font-size:14px}.route-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.tag{border:1px solid #c9a45c55;color:var(--gold-light);padding:6px 10px;font-size:11px;letter-spacing:.5px}
+.contact{background:radial-gradient(ellipse at 90% 10%,#3a2d1b 0%,#111 47%)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;margin-top:35px;align-items:stretch}.contact-card{background:#17191a;border:1px solid #c9a45c55;padding:30px}.phone-row{padding:13px 0;border-bottom:1px solid var(--line)}.phone-row:last-of-type{border:0}.phone-label{display:block;color:var(--muted);font-size:11px;letter-spacing:2px}.phone{font-size:25px;font-weight:800;color:var(--gold-light)}.messengers{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.message{border:1px solid #ffffff38;padding:10px 13px;font-size:13px}.message:hover{border-color:var(--gold);color:var(--gold-light)}.note{color:var(--muted);font-size:13px;margin-top:15px}.contact-visual{min-height:310px;background:linear-gradient(0deg,#080909a8,#08090920),url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=85') center/cover;display:flex;align-items:flex-end;padding:25px}.contact-visual strong{font-size:25px;max-width:300px;line-height:1.2}
+footer{padding:25px 0;border-top:1px solid var(--line);color:#8e8a82;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}.nav{height:70px}.nav>.btn{padding:10px 12px;font-size:12px}.hero{min-height:690px;background-position:58% center}.hero-content{padding-top:140px}.hero:after{width:130px;height:130px;right:-35px;bottom:5%}.strip-inner{grid-template-columns:1fr}.strip-item{border-right:0;border-bottom:1px solid var(--line);padding:14px 5px}.strip-item:last-child{border:0}.services{grid-template-columns:1fr}.two-col,.contact-grid{grid-template-columns:1fr}.car-photo{height:260px}.features{grid-template-columns:1fr}.route-box{grid-template-columns:1fr}.contact-visual{min-height:220px}section{padding:65px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">ТАКСИ <b>КОМФОРТ</b></a><nav class="links"><a href="#services">Услуги</a><a href="#about">Автомобиль</a><a href="#routes">Направления</a><a href="#contacts">Контакты</a></nav><a class="btn gold" href="#contacts">Заказать поездку</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content">
+<div class="kicker">ПМР · Молдова · Междугородние поездки</div>
+<h1>Ваша дорога.<br><span>Наш комфорт.</span></h1>
+<p class="lead">Такси «Комфорт» — поездки по Приднестровью и Молдове. Трансфер в аэропорт и на автовокзалы Кишинёва на комфортном Ford Fusion.</p>
+<div class="hero-actions"><a class="btn gold" href="tel:+37377539786">☎ Позвонить</a><a class="btn ghost" href="https://t.me/taxi_mol" target="_blank" rel="noopener">✈ Написать в Telegram</a></div>
+<div class="mini-info"><span>Комфортный Ford Fusion</span><span>Поездки по договорённости</span></div>
+</div></div></section>
+<div class="strip"><div class="wrap strip-inner">
+<div class="strip-item"><strong>ПМР и Молдова</strong><small>Поездки по согласованным маршрутам</small></div>
+<div class="strip-item"><strong>Аэропорт Кишинёва</strong><small>Трансфер туда и обратно</small></div>
+<div class="strip-item"><strong>Ford Fusion</strong><small>Комфортный автомобиль для поездки</small></div>
+</div></div>
+<section id="services"><div class="wrap"><div class="eyebrow">Наши услуги</div><h2 class="heading">Продуманные поездки<br>для ваших планов</h2><p class="sub">Заранее согласуем маршрут и время отправления. Свяжитесь с нами, чтобы уточнить детали и стоимость.</p>
+<div class="services">
+<article class="service"><div class="symbol">⌖</div><h3>Поездки по ПМР</h3><p>Перевозки между городами и населёнными пунктами Приднестровья.</p></article>
+<article class="service"><div class="symbol">↗</div><h3>ПМР — Молдова</h3><p>Поездки по маршрутам между Приднестровьем и Молдовой.</p></article>
+<article class="service"><div class="symbol">✈</div><h3>Аэропорт и вокзалы</h3><p>Трансфер в аэропорт и на автовокзалы Кишинёва, встреча по предварительной договорённости.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap two-col"><div><div class="eyebrow">Автомобиль</div><h2 class="heading">Комфорт в каждой детали</h2><p class="sub">Для поездок используется Ford Fusion — удобный автомобиль для городских и междугородних маршрутов.</p>
+<div class="features"><div class="feature"><i>✓</i><span>Комфортный салон</span></div><div class="feature"><i>✓</i><span>Поездки по предварительной договорённости</span></div><div class="feature"><i>✓</i><span>Согласование маршрута</span></div><div class="feature"><i>✓</i><span>Связь по телефону и в мессенджерах</span></div></div>
+</div><div class="car-photo" role="img" aria-label="Автомобиль"></div></div></section>
+<section id="routes"><div class="wrap"><div class="eyebrow">География поездок</div><h2 class="heading">От города до аэропорта</h2><p class="sub">Уточните нужное направление — обсудим маршрут, время и стоимость поездки.</p>
+<div class="route-box"><div><div class="route-title">ПМР ⇄ Молдова</div><div class="route-text">В том числе трансфер в аэропорт и на автовокзалы Кишинёва.</div><div class="route-tags"><span class="tag">ТИРАСПОЛЬ</span><span class="tag">БЕНДЕРЫ</span><span class="tag">КИШИНЁВ</span><span class="tag">АЭРОПОРТ</span></div></div><a class="btn gold" href="https://t.me/taxi_mol" target="_blank" rel="noopener">Уточнить маршрут</a></div>
+</div></section>
+<section class="contact" id="contacts"><div class="wrap"><div class="eyebrow">Всегда на связи</div><h2 class="heading">Планируете поездку?</h2><p class="sub">Позвоните или напишите — договоримся о маршруте и времени.</p>
+<div class="contact-grid"><div class="contact-card">
+<div class="phone-row"><span class="phone-label">ПМР</span><a class="phone" href="tel:+37377539786">077 539 786</a></div>
+<div class="phone-row"><span class="phone-label">МОЛДОВА</span><a class="phone" href="tel:+37360982124">+373 60 982 124</a></div>
+<div class="messengers"><a class="message" href="https://t.me/taxi_mol" target="_blank" rel="noopener">Telegram · @taxi_mol</a><a class="message" href="viber://chat?number=%2B37360982124">Viber</a><a class="message" href="https://wa.me/37360982124" target="_blank" rel="noopener">WhatsApp</a></div>
+<p class="note">Нажмите на номер, чтобы позвонить. Для сообщений выберите удобный мессенджер.</p>
+</div><div class="contact-visual"><strong>Комфортная поездка начинается с простого звонка.</strong></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Такси Комфорт ПМР и Молдова</span><span>Поездки по предварительной договорённости</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
